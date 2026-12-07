@@ -3,6 +3,11 @@
   "description": "Custom policy group icons for Surge",
   "icons": [
     {
+      "name": "AAlpha",
+      "category": "01 非国家图标",
+      "url": "https://raw.githubusercontent.com/ZzQiao7/goodgood/main/AAlpha.png?v=aa0772dd3c86"
+    },
+    {
       "name": "alien-monster",
       "category": "01 非国家图标",
       "url": "https://raw.githubusercontent.com/ZzQiao7/goodgood/main/alien-monster.png?v=4afe29c05e19"
